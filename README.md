@@ -1,3 +1,5 @@
+> **Código-fonte completo:** baixe o arquivo `cabe-no-bolso.zip` deste repositório e extraia (botão direito → Extrair tudo). As pastas `src`, `docs` e `exemplos` citadas abaixo estão dentro dele.
+
 # Cabe no Bolso — planejador de despesas compartilhadas
 
 Aplicação Java Swing (arquitetura MVC) para planejar um passeio em grupo: cadastra participantes com orçamento, registra despesas **fixas** (divididas entre os selecionados) e **por pessoa** (valor unitário para cada selecionado), calcula quanto cada um vai gastar e indica quem está dentro ou acima do limite. O planejamento é salvo e recuperado por serialização. Inclui o **simulador de alternativas** (objetivo extra).
